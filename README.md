@@ -7,7 +7,7 @@ PROJECT OVERVIEW
 The Linear Search Algorithm Visualizer is a web-based application developed using Python, Flask, HTML, CSS, and JavaScript. It helps users understand how the Linear Search algorithm works by searching for a target element in an array and displaying the searching process step by step.
 
 The application highlights checked elements, identifies the target element when found, displays the target index, and counts the number of comparisons performed.
-
+ 
 OBJECTIVES
 
 Understand the working of the Linear Search algorithm.   
