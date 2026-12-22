@@ -1,6 +1,6 @@
 Linear Search Algorithm Visualizer
 
- 
+  
 
 PROJECT OVERVIEW
  
